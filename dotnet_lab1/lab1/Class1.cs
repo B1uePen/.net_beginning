@@ -24,19 +24,19 @@ namespace dotnet_lab1.lab1
             return Math.Pow(Math.Sin(x + 2), 3) / Math.Pow(Math.Sin(x + 2), 3);
         }
 
-        public void tab(double xn = 2.1, double xk = 16.5, double h = 0.2, double a = 7)
+        public void tab(double xn = 2.1, double xk = 16.5, double h = 0.2, double a = 13)
         {
             double x = xn, y;
             int i = 0;
             while (x <= xk)
             {
-                if (x < 0)
+                if (x < 5)
                 {
                     y = f1(x);
                 }
                 else
                 {
-                    if ((x >= 0) && (x < a))
+                    if ((x >= 5) && (x < a))
                     {
                         y = f2(x);
                     }
